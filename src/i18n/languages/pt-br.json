@@ -1,0 +1,143 @@
+{
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "experience": "Experiência",
+    "skills": "Habilidades",
+    "education": "Formação",
+    "contact": "Contato"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "name": "Fabrício Roberto",
+    "title": "Desenvolvedor Full Stack",
+    "bio": "Acredito no crescimento técnico contínuo como base da excelência em engenharia de software. Construindo sistemas escaláveis com boas práticas e clean architecture.",
+    "cta": "Entre em contato",
+    "viewWork": "Ver meu trabalho"
+  },
+  "about": {
+    "title": "Sobre mim",
+    "description": "Acredito que o crescimento técnico e profissional contínuo é a base da excelência em engenharia de software. Priorizo boas práticas, clean architecture e código de alta qualidade para entregar sistemas escaláveis, resilientes e confiáveis. Valorizo uma mentalidade positiva, colaboração forte e compartilhamento de conhecimento como motores de times de alta performance. Atualmente me formando em Ciência da Computação na UNIT.",
+    "yearsExperience": "+1 ano profissional",
+    "companies": "Vox + 3 residências"
+  },
+  "experience": {
+    "sectionNumber": "02.",
+    "title": "Experiência",
+    "subtitle": "Minha jornada profissional e as empresas com as quais trabalhei.",
+    "items": [
+      {
+        "company": "Vox · 2ª promoção",
+        "role": "Desenvolvedor Full Stack Júnior III",
+        "period": "Nov 2025 - Presente",
+        "description": "Após a segunda promoção, assumi entregas de alta complexidade no produto. Desenvolvi um editor de PPTX completo (importar, exportar e editar), implementei integrações de STT/TTS, processamento paralelo com Hangfire e boas práticas de streaming e SSE. Foco em escalabilidade e participação ativa em todas as features de alta relevância.",
+        "tags": ["Vue 3", ".NET", "Hangfire", "SSE", "Streaming", "STT/TTS", "PPTX"]
+      },
+      {
+        "company": "Starian — Residência de Software",
+        "role": "Desenvolvedor",
+        "period": "2026.1 · 6 meses (atual)",
+        "description": "Desenvolvimento de uma solução RAG (Retrieval-Augmented Generation) com IA para busca inteligente de informações em documentos internos da empresa. Permite consulta semântica e acesso rápido à base de conhecimento corporativa. Realizada em paralelo à atuação na Vox.",
+        "tags": ["Python", "PostgreSQL", "LangChain", "LLM", "ChromaDB", "RAG"]
+      },
+      {
+        "company": "Vox · 1ª promoção",
+        "role": "Desenvolvedor Full Stack Júnior II",
+        "period": "Jul 2025 - Nov 2025",
+        "description": "Após a primeira promoção, ganhei mais autonomia e responsabilidades, começando a atuar full stack com .NET. Implementei um editor rich text no frontend, desenvolvi uma biblioteca em .NET para exportação de Markdown para DOCX/PDF e criei uma biblioteca frontend reutilizável (Vite + TailwindCSS + Vue 3). Aprofundamento em Pinia e arquitetura de componentes.",
+        "tags": ["Vue 3", ".NET", "Pinia", "Vite", "TailwindCSS", "Rich Text", "Bibliotecas"]
+      },
+      {
+        "company": "Vox · Ingresso",
+        "role": "Desenvolvedor Full Stack Júnior",
+        "period": "Fev 2025 - Jul 2025",
+        "description": "Ingresso na Vox como desenvolvedor júnior. Fase de aprendizado intenso da stack e do produto, com contribuições em features de frontend usando Vue 3, Vuetify e SCSS. Implementação de design responsivo e integrações iniciais com o backend, construindo a base técnica que sustentou as evoluções seguintes.",
+        "tags": ["Vue 3", "Vuetify", "SCSS", "Design Responsivo"]
+      },
+      {
+        "company": "ITP Soluções — Residência de Software",
+        "role": "Desenvolvedor",
+        "period": "2025.1 · 6 meses",
+        "description": "Desenvolvimento de uma biblioteca de dashboards reutilizáveis para projetos do Instituto de Tecnologia e Pesquisa, com foco em interface limpa, componentes flexíveis e fácil integração.",
+        "tags": ["JavaScript", "CSS", "Dashboards", "Biblioteca"]
+      },
+      {
+        "company": "Fundação de Saúde Parreiras Horta — Residência de Software",
+        "role": "Desenvolvedor",
+        "period": "2024.2 · 6 meses",
+        "description": "Primeira residência de software (jun/2024). Criação de um sistema de registro de não conformidades para a fundação de saúde, com foco em usabilidade e processos internos do setor.",
+        "tags": ["HTML5", "JavaScript", "CSS"]
+      }
+    ]
+  },
+  "skills": {
+    "sectionNumber": "03.",
+    "title": "Skills & Tech",
+    "subtitle": "Tecnologias e ferramentas com as quais trabalho diariamente.",
+    "categories": [
+      {
+        "name": "Backend",
+        "icon": "code",
+        "items": ["Node.js", ".NET", "Express", "Python", "REST API"]
+      },
+      {
+        "name": "Frontend",
+        "icon": "frontend",
+        "items": ["Vue.js", "Vuetify", "Pinia", "Vite", "React", "TypeScript", "TailwindCSS", "HTML/CSS", "JavaScript"]
+      },
+      {
+        "name": "Database",
+        "icon": "database",
+        "items": ["PostgreSQL", "MongoDB", "Redis", "ChromaDB"]
+      },
+      {
+        "name": "DevOps & Cloud",
+        "icon": "devops",
+        "items": ["Docker", "CI/CD", "GitHub Actions", "Linux"]
+      },
+      {
+        "name": "Ferramentas & Métodos",
+        "icon": "tools",
+        "items": ["Git", "VS Code", "Postman", "Figma", "Scrum", "Clean Architecture", "TDD"]
+      },
+      {
+        "name": "IA & Testes",
+        "icon": "ai",
+        "items": ["Claude AI", "ChatGPT", "LangChain", "Vitest", "pytest"]
+      }
+    ]
+  },
+  "education": {
+    "title": "Formação",
+    "items": [
+      {
+        "institution": "Universidade Tiradentes",
+        "degree": "Bacharelado em Ciência da Computação",
+        "period": "2024 - 2028"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Vamos trabalhar juntos?",
+    "description": "Estou sempre aberto a novos desafios e oportunidades. Se você tem um projeto interessante ou quer trocar uma ideia, entre em contato!",
+    "cta": "Entre em contato",
+    "email": "Email"
+  },
+  "footer": {
+    "description": "Desenvolvedor Full Stack de Sergipe, Brasil. Construindo soluções escaláveis com tecnologias modernas.",
+    "links": "LINKS",
+    "contactTitle": "CONTATO",
+    "rights": "Todos os direitos reservados.",
+    "sourceCode": "Código fonte"
+  },
+  "contextMenu": {
+    "back": "Voltar",
+    "forward": "Avançar",
+    "reload": "Recarregar",
+    "copy": "Copiar",
+    "selectAll": "Selecionar tudo",
+    "share": "Compartilhar",
+    "shareLinkedin": "LinkedIn",
+    "shareTwitter": "Twitter/X"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "education": "Education",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Fabrício Roberto",
+    "title": "Full Stack Developer",
+    "bio": "I believe continuous technical growth is the foundation of excellence in software engineering. Building scalable systems with best practices and clean architecture.",
+    "cta": "Get in touch",
+    "viewWork": "View my work"
+  },
+  "about": {
+    "title": "About me",
+    "description": "I believe continuous technical and professional growth is the foundation of excellence in software engineering. I prioritize best practices, clean architecture, and high-quality code to deliver scalable, resilient, and reliable systems. I value a positive mindset, strong collaboration, and knowledge sharing as key drivers of high-performing teams. Currently pursuing my Computer Science degree at UNIT.",
+    "yearsExperience": "+1 year professional",
+    "companies": "Vox + 3 residencies"
+  },
+  "experience": {
+    "sectionNumber": "02.",
+    "title": "Experience",
+    "subtitle": "My professional journey and the companies I've worked with.",
+    "items": [
+      {
+        "company": "Vox · 2nd promotion",
+        "role": "Full Stack Developer · Junior III",
+        "period": "Nov 2025 - Present",
+        "description": "After the second promotion, I took on high-complexity deliveries in the product. Built a complete PPTX editor (import, export, edit), implemented STT/TTS integrations, parallel processing with Hangfire, and streaming/SSE best practices. Focused on scalability and active participation in all high-impact features.",
+        "tags": ["Vue 3", ".NET", "Hangfire", "SSE", "Streaming", "STT/TTS", "PPTX"]
+      },
+      {
+        "company": "Starian — Software Residency",
+        "role": "Developer",
+        "period": "2026.1 · 6 months (current)",
+        "description": "Built an AI-powered RAG (Retrieval-Augmented Generation) solution for intelligent search across the company's internal documents, enabling semantic queries and fast access to corporate knowledge. Carried out in parallel with my work at Vox.",
+        "tags": ["Python", "PostgreSQL", "LangChain", "LLM", "ChromaDB", "RAG"]
+      },
+      {
+        "company": "Vox · 1st promotion",
+        "role": "Full Stack Developer · Junior II",
+        "period": "Jul 2025 - Nov 2025",
+        "description": "After the first promotion, I gained more autonomy and responsibility, starting full stack work with .NET. Implemented a rich text editor on the frontend, built a .NET library for Markdown-to-DOCX/PDF export and a reusable frontend library (Vite + TailwindCSS + Vue 3). Deeper work on Pinia and component architecture.",
+        "tags": ["Vue 3", ".NET", "Pinia", "Vite", "TailwindCSS", "Rich Text", "Libraries"]
+      },
+      {
+        "company": "Vox · Joining",
+        "role": "Full Stack Developer · Junior",
+        "period": "Feb 2025 - Jul 2025",
+        "description": "Joined Vox as a junior developer. Intense learning phase of both the stack and the product, contributing to frontend features with Vue 3, Vuetify and SCSS. Implemented responsive design and initial backend integrations, building the technical foundation that supported the next steps.",
+        "tags": ["Vue 3", "Vuetify", "SCSS", "Responsive Design"]
+      },
+      {
+        "company": "ITP Soluções — Software Residency",
+        "role": "Developer",
+        "period": "2025.1 · 6 months",
+        "description": "Built a reusable dashboards library for Instituto de Tecnologia e Pesquisa projects, focused on clean interface, flexible components and easy integration.",
+        "tags": ["JavaScript", "CSS", "Dashboards", "Library"]
+      },
+      {
+        "company": "Fundação de Saúde Parreiras Horta — Software Residency",
+        "role": "Developer",
+        "period": "2024.2 · 6 months",
+        "description": "First software residency (Jun/2024). Built a non-conformity records system for the health foundation, focused on usability and the sector's internal processes.",
+        "tags": ["HTML5", "JavaScript", "CSS"]
+      }
+    ]
+  },
+  "skills": {
+    "sectionNumber": "03.",
+    "title": "Skills & Tech",
+    "subtitle": "Technologies and tools I work with daily.",
+    "categories": [
+      {
+        "name": "Backend",
+        "icon": "code",
+        "items": ["Node.js", ".NET", "Express", "Python", "REST API"]
+      },
+      {
+        "name": "Frontend",
+        "icon": "frontend",
+        "items": ["Vue.js", "Vuetify", "Pinia", "Vite", "React", "TypeScript", "TailwindCSS", "HTML/CSS", "JavaScript"]
+      },
+      {
+        "name": "Database",
+        "icon": "database",
+        "items": ["PostgreSQL", "MongoDB", "Redis", "ChromaDB"]
+      },
+      {
+        "name": "DevOps & Cloud",
+        "icon": "devops",
+        "items": ["Docker", "CI/CD", "GitHub Actions", "Linux"]
+      },
+      {
+        "name": "Tools & Methods",
+        "icon": "tools",
+        "items": ["Git", "VS Code", "Postman", "Figma", "Scrum", "Clean Architecture", "TDD"]
+      },
+      {
+        "name": "AI & Testing",
+        "icon": "ai",
+        "items": ["Claude AI", "ChatGPT", "LangChain", "Vitest", "pytest"]
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "institution": "Universidade Tiradentes",
+        "degree": "Bachelor in Computer Science",
+        "period": "2024 - 2028"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's work together?",
+    "description": "I'm always open to new challenges and opportunities. If you have an interesting project or just want to chat, get in touch!",
+    "cta": "Get in touch",
+    "email": "Email"
+  },
+  "footer": {
+    "description": "Full Stack Developer from Sergipe, Brazil. Building scalable solutions with modern technologies.",
+    "links": "LINKS",
+    "contactTitle": "CONTACT",
+    "rights": "All rights reserved.",
+    "sourceCode": "Source code"
+  },
+  "contextMenu": {
+    "back": "Back",
+    "forward": "Forward",
+    "reload": "Reload",
+    "copy": "Copy",
+    "selectAll": "Select all",
+    "share": "Share",
+    "shareLinkedin": "LinkedIn",
+    "shareTwitter": "Twitter/X"
+  }
+}
