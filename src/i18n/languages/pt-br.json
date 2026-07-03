@@ -27,18 +27,25 @@
     "subtitle": "Minha jornada profissional e as empresas com as quais trabalhei.",
     "items": [
       {
+        "company": "Vox · 3ª promoção",
+        "role": "Desenvolvedor Full Stack Júnior IV",
+        "period": "Jul 2026 - Presente",
+        "description": "Terceira promoção em menos de um ano e meio, reconhecendo um ciclo de entregas de alto impacto. Nova fase com ainda mais autonomia sobre features críticas do produto, voz ativa nas decisões de arquitetura e papel de referência técnica no time. O foco segue em unir IA, performance e escalabilidade nas entregas mais relevantes.",
+        "tags": ["Vue 3", ".NET", "IA", "Arquitetura", "Escalabilidade"]
+      },
+      {
         "company": "Vox · 2ª promoção",
         "role": "Desenvolvedor Full Stack Júnior III",
-        "period": "Nov 2025 - Presente",
-        "description": "Após a segunda promoção, assumi entregas de alta complexidade no produto. Desenvolvi um editor de PPTX completo (importar, exportar e editar), implementei integrações de STT/TTS, processamento paralelo com Hangfire e boas práticas de streaming e SSE. Foco em escalabilidade e participação ativa em todas as features de alta relevância.",
-        "tags": ["Vue 3", ".NET", "Hangfire", "SSE", "Streaming", "STT/TTS", "PPTX"]
+        "period": "Nov 2025 - Jul 2026",
+        "description": "Assumi entregas de alta complexidade no produto: editor de PPTX completo (importar, exportar e editar), integrações de STT/TTS e boas práticas de streaming e SSE, com participação ativa nas features de maior relevância.",
+        "tags": ["Vue 3", ".NET", "SSE", "Streaming", "STT/TTS", "PPTX"]
       },
       {
         "company": "Starian — Residência de Software",
         "role": "Desenvolvedor",
-        "period": "2026.1 · 6 meses (atual)",
-        "description": "Desenvolvimento de uma solução RAG (Retrieval-Augmented Generation) com IA para busca inteligente de informações em documentos internos da empresa. Permite consulta semântica e acesso rápido à base de conhecimento corporativa. Realizada em paralelo à atuação na Vox.",
-        "tags": ["Python", "PostgreSQL", "LangChain", "LLM", "ChromaDB", "RAG"]
+        "period": "2026.1 · 6 meses",
+        "description": "Desenvolvimento de uma solução RAG (Retrieval-Augmented Generation) com IA para busca inteligente em documentos internos da empresa. API em FastAPI com ingestão de texto, PDF, Word e imagens (OCR), busca semântica com PostgreSQL + pgvector e suporte a múltiplos provedores de LLM via LangChain. Realizada em paralelo à atuação na Vox.",
+        "tags": ["Python", "FastAPI", "PostgreSQL", "pgvector", "LangChain", "RAG"]
       },
       {
         "company": "Vox · 1ª promoção",
@@ -78,7 +85,7 @@
       {
         "name": "Backend",
         "icon": "code",
-        "items": ["Node.js", ".NET", "Express", "Python", "REST API"]
+        "items": ["Node.js", ".NET", "Express", "Python", "FastAPI", "Hangfire", "REST API"]
       },
       {
         "name": "Frontend",
@@ -88,7 +95,7 @@
       {
         "name": "Database",
         "icon": "database",
-        "items": ["PostgreSQL", "MongoDB", "Redis", "ChromaDB"]
+        "items": ["PostgreSQL", "pgvector", "MongoDB", "Redis"]
       },
       {
         "name": "DevOps & Cloud",

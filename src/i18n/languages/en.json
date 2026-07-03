@@ -27,18 +27,25 @@
     "subtitle": "My professional journey and the companies I've worked with.",
     "items": [
       {
+        "company": "Vox · 3rd promotion",
+        "role": "Full Stack Developer · Junior IV",
+        "period": "Jul 2026 - Present",
+        "description": "Third promotion in under a year and a half, recognizing a cycle of high-impact deliveries. A new phase with even more autonomy over critical product features, an active voice in architecture decisions and a technical reference role within the team. The focus remains on combining AI, performance and scalability in the most impactful deliveries.",
+        "tags": ["Vue 3", ".NET", "AI", "Architecture", "Scalability"]
+      },
+      {
         "company": "Vox · 2nd promotion",
         "role": "Full Stack Developer · Junior III",
-        "period": "Nov 2025 - Present",
-        "description": "After the second promotion, I took on high-complexity deliveries in the product. Built a complete PPTX editor (import, export, edit), implemented STT/TTS integrations, parallel processing with Hangfire, and streaming/SSE best practices. Focused on scalability and active participation in all high-impact features.",
-        "tags": ["Vue 3", ".NET", "Hangfire", "SSE", "Streaming", "STT/TTS", "PPTX"]
+        "period": "Nov 2025 - Jul 2026",
+        "description": "Took on high-complexity product deliveries: a complete PPTX editor (import, export, edit), STT/TTS integrations and streaming/SSE best practices, with active participation in the highest-impact features.",
+        "tags": ["Vue 3", ".NET", "SSE", "Streaming", "STT/TTS", "PPTX"]
       },
       {
         "company": "Starian — Software Residency",
         "role": "Developer",
-        "period": "2026.1 · 6 months (current)",
-        "description": "Built an AI-powered RAG (Retrieval-Augmented Generation) solution for intelligent search across the company's internal documents, enabling semantic queries and fast access to corporate knowledge. Carried out in parallel with my work at Vox.",
-        "tags": ["Python", "PostgreSQL", "LangChain", "LLM", "ChromaDB", "RAG"]
+        "period": "2026.1 · 6 months",
+        "description": "Built an AI-powered RAG (Retrieval-Augmented Generation) solution for intelligent search across the company's internal documents. FastAPI-based service with ingestion of text, PDF, Word and images (OCR), semantic search powered by PostgreSQL + pgvector and multi-provider LLM support via LangChain. Carried out in parallel with my work at Vox.",
+        "tags": ["Python", "FastAPI", "PostgreSQL", "pgvector", "LangChain", "RAG"]
       },
       {
         "company": "Vox · 1st promotion",
@@ -78,7 +85,7 @@
       {
         "name": "Backend",
         "icon": "code",
-        "items": ["Node.js", ".NET", "Express", "Python", "REST API"]
+        "items": ["Node.js", ".NET", "Express", "Python", "FastAPI", "Hangfire", "REST API"]
       },
       {
         "name": "Frontend",
@@ -88,7 +95,7 @@
       {
         "name": "Database",
         "icon": "database",
-        "items": ["PostgreSQL", "MongoDB", "Redis", "ChromaDB"]
+        "items": ["PostgreSQL", "pgvector", "MongoDB", "Redis"]
       },
       {
         "name": "DevOps & Cloud",
