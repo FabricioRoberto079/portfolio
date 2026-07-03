@@ -30,7 +30,7 @@
         "company": "Vox · 3rd promotion",
         "role": "Full Stack Developer · Junior IV",
         "period": "Jul 2026 - Present",
-        "description": "Third promotion in under a year and a half, recognizing a cycle of high-impact deliveries. A new phase with even more autonomy over critical product features, an active voice in architecture decisions and a technical reference role within the team. The focus remains on combining AI, performance and scalability in the most impactful deliveries.",
+        "description": "Third promotion in under a year and a half at the company, the result of a consistent cycle of high-impact deliveries. In this new stage, I take ownership of the product's most critical features, contribute directly to architecture decisions and act as a technical reference within the team — bringing together AI, performance and scalability in everyday work.",
         "tags": ["Vue 3", ".NET", "AI", "Architecture", "Scalability"]
       },
       {
@@ -44,7 +44,7 @@
         "company": "Starian — Software Residency",
         "role": "Developer",
         "period": "2026.1 · 6 months",
-        "description": "Built an AI-powered RAG (Retrieval-Augmented Generation) solution for intelligent search across the company's internal documents. FastAPI-based service with ingestion of text, PDF, Word and images (OCR), semantic search powered by PostgreSQL + pgvector and multi-provider LLM support via LangChain. Carried out in parallel with my work at Vox.",
+        "description": "Built an AI-powered RAG (Retrieval-Augmented Generation) solution for intelligent search across the company's internal documents. FastAPI-based service with ingestion of text, PDF, Word and images (OCR), semantic search powered by PostgreSQL + pgvector and multi-provider LLM support via LangChain. Residency carried out through my university.",
         "tags": ["Python", "FastAPI", "PostgreSQL", "pgvector", "LangChain", "RAG"]
       },
       {

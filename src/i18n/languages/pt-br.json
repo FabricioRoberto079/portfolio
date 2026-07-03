@@ -30,7 +30,7 @@
         "company": "Vox · 3ª promoção",
         "role": "Desenvolvedor Full Stack Júnior IV",
         "period": "Jul 2026 - Presente",
-        "description": "Terceira promoção em menos de um ano e meio, reconhecendo um ciclo de entregas de alto impacto. Nova fase com ainda mais autonomia sobre features críticas do produto, voz ativa nas decisões de arquitetura e papel de referência técnica no time. O foco segue em unir IA, performance e escalabilidade nas entregas mais relevantes.",
+        "description": "Terceira promoção em menos de um ano e meio de empresa, fruto de um ciclo consistente de entregas de alto impacto. Nesta nova etapa, assumo com autonomia as features mais críticas do produto, contribuo diretamente nas decisões de arquitetura e atuo como referência técnica no time — unindo IA, performance e escalabilidade no dia a dia.",
         "tags": ["Vue 3", ".NET", "IA", "Arquitetura", "Escalabilidade"]
       },
       {
@@ -44,7 +44,7 @@
         "company": "Starian — Residência de Software",
         "role": "Desenvolvedor",
         "period": "2026.1 · 6 meses",
-        "description": "Desenvolvimento de uma solução RAG (Retrieval-Augmented Generation) com IA para busca inteligente em documentos internos da empresa. API em FastAPI com ingestão de texto, PDF, Word e imagens (OCR), busca semântica com PostgreSQL + pgvector e suporte a múltiplos provedores de LLM via LangChain. Realizada em paralelo à atuação na Vox.",
+        "description": "Desenvolvimento de uma solução RAG (Retrieval-Augmented Generation) com IA para busca inteligente em documentos internos da empresa. API em FastAPI com ingestão de texto, PDF, Word e imagens (OCR), busca semântica com PostgreSQL + pgvector e suporte a múltiplos provedores de LLM via LangChain. Residência realizada pela faculdade.",
         "tags": ["Python", "FastAPI", "PostgreSQL", "pgvector", "LangChain", "RAG"]
       },
       {
