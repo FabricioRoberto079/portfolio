@@ -1,4 +1,4 @@
-import { ref, onMounted, onUnmounted } from 'vue'
+import { onMounted, onUnmounted, ref } from 'vue'
 
 export function useScrollSpy(sectionIds: string[]) {
   const activeSection = ref(sectionIds[0])
@@ -8,11 +8,12 @@ export function useScrollSpy(sectionIds: string[]) {
     const visibleSections = new Map<string, number>()
 
     observer = new IntersectionObserver(
-      (entries) => {
+      entries => {
         for (const entry of entries) {
           if (entry.isIntersecting) {
             visibleSections.set(entry.target.id, entry.intersectionRatio)
-          } else {
+          }
+          else {
             visibleSections.delete(entry.target.id)
           }
         }
@@ -34,7 +35,8 @@ export function useScrollSpy(sectionIds: string[]) {
 
     for (const id of sectionIds) {
       const el = document.getElementById(id)
-      if (el) observer.observe(el)
+      if (el)
+        observer.observe(el)
     }
   })
 

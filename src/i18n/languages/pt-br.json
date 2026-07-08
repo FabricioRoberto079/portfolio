@@ -16,6 +16,7 @@
     "viewWork": "Ver meu trabalho"
   },
   "about": {
+    "sectionNumber": "01.",
     "title": "Sobre mim",
     "description": "Acredito que o crescimento técnico e profissional contínuo é a base da excelência em engenharia de software. Priorizo boas práticas, clean architecture e código de alta qualidade para entregar sistemas escaláveis, resilientes e confiáveis. Valorizo uma mentalidade positiva, colaboração forte e compartilhamento de conhecimento como motores de times de alta performance. Atualmente me formando em Ciência da Computação na UNIT.",
     "yearsExperience": "+1 ano profissional",
@@ -115,6 +116,7 @@
     ]
   },
   "education": {
+    "sectionNumber": "04.",
     "title": "Formação",
     "items": [
       {

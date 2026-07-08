@@ -1,13 +1,7 @@
 import { ref, watchEffect } from 'vue'
 
-const isDark = ref(true)
-
-function initTheme() {
-  const stored = localStorage.getItem('theme')
-  if (stored) {
-    isDark.value = stored === 'dark'
-  }
-}
+const stored = localStorage.getItem('theme')
+const isDark = ref(stored ? stored === 'dark' : true)
 
 watchEffect(() => {
   const html = document.documentElement
@@ -21,8 +15,6 @@ watchEffect(() => {
 })
 
 export function useTheme() {
-  initTheme()
-
   function toggleTheme() {
     isDark.value = !isDark.value
   }

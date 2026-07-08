@@ -25,8 +25,8 @@ export const vReveal: Directive<HTMLElement, number | RevealOptions | undefined>
     if (delay)
       el.style.transitionDelay = `${delay}ms`
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
         if (entry.isIntersecting) {
           el.classList.add('is-visible')
           if (once)

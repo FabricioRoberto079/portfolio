@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ref } from 'vue'
 import { useScrollSpy } from '@composable/useScrollSpy'
 import { useTheme } from '@composable/useTheme'
-import { techIcons } from '@/icons'
+import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { techIcons } from '@/icons'
 
 const { t, locale } = useI18n()
 const { isDark, toggleTheme } = useTheme()
@@ -12,17 +12,17 @@ const navItems = ['home', 'about', 'experience', 'skills', 'education']
 const { activeSection } = useScrollSpy(navItems)
 const mobileMenuOpen = ref(false)
 
-function toggleLocale() {
-  locale.value = locale.value === 'pt-BR' ? 'en' : 'pt-BR'
-  localStorage.setItem('locale', locale.value)
+function setLocale(value: 'pt-BR' | 'en') {
+  locale.value = value
+  localStorage.setItem('locale', value)
 }
 </script>
 
 <template>
-  <nav class="sticky top-0 z-50 border-b border-gray-200 bg-white/80 backdrop-blur-md dark:border-gray-700 dark:bg-gray-900/80">
-    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-      <a href="#" class="text-lg font-bold text-primary-600 dark:text-primary-400">
-        FR
+  <nav class="sticky top-0 z-[60] border-b border-line1 bg-navbg backdrop-blur-[14px] transition-colors duration-300">
+    <div class="mx-auto flex max-w-[1120px] flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-7">
+      <a href="#home" class="flex items-center text-[17px] font-semibold text-tx1">
+        <span class="inline-flex h-[26px] w-auto items-center [&>svg]:h-full [&>svg]:w-auto" aria-label="FR" v-html="techIcons.logo" />
       </a>
 
       <div class="hidden items-center gap-6 md:flex">
@@ -30,34 +30,45 @@ function toggleLocale() {
           v-for="item in navItems"
           :key="item"
           :href="`#${item}`"
-          class="link-underline text-sm transition-colors duration-300"
+          class="text-[13.5px] transition-colors duration-300"
           :class="activeSection === item
-            ? 'text-primary-600 font-semibold dark:text-primary-400 is-active'
-            : 'text-gray-600 hover:text-primary-600 dark:text-gray-300 dark:hover:text-primary-400'"
+            ? 'font-semibold text-acc-strong'
+            : 'text-tx2 hover:text-tx1'"
         >
           {{ t(`nav.${item}`) }}
         </a>
       </div>
 
-      <div class="flex items-center gap-3">
-        <button
-          class="rounded-lg border border-gray-200 px-3 py-1.5 text-xs font-medium transition-colors hover:bg-gray-100 dark:border-gray-600 dark:hover:bg-gray-800"
-          @click="toggleLocale"
-        >
-          {{ locale === 'pt-BR' ? '🇧🇷 PT' : '🇺🇸 EN' }}
-        </button>
+      <div class="flex items-center gap-2.5">
+        <div role="group" aria-label="Idioma" class="flex overflow-hidden rounded-[9px] border border-line3">
+          <button
+            class="px-[13px] py-2 text-[11.5px] font-semibold tracking-[0.04em] transition-colors duration-300"
+            :class="locale === 'pt-BR' ? 'bg-acc/18 text-acc-strong' : 'bg-transparent text-mut1'"
+            @click="setLocale('pt-BR')"
+          >
+            PT
+          </button>
+          <button
+            class="px-[13px] py-2 text-[11.5px] font-semibold tracking-[0.04em] transition-colors duration-300"
+            :class="locale === 'en' ? 'bg-acc/18 text-acc-strong' : 'bg-transparent text-mut1'"
+            @click="setLocale('en')"
+          >
+            EN
+          </button>
+        </div>
 
         <button
-          class="flex items-center justify-center rounded-lg border border-gray-200 px-3 py-1.5 transition-colors hover:bg-gray-100 dark:border-gray-600 dark:hover:bg-gray-800"
+          class="flex size-[34px] items-center justify-center rounded-[9px] border border-line3 text-mut1 transition-colors duration-300 hover:border-acc/55 hover:text-tx1"
+          aria-label="Alternar tema"
           @click="toggleTheme"
         >
           <span class="inline-flex size-4 items-center justify-center" v-html="isDark ? techIcons.sun : techIcons.moon" />
         </button>
 
         <button
-          class="rounded-lg border border-gray-200 p-1.5 transition-colors hover:bg-gray-100 md:hidden dark:border-gray-600 dark:hover:bg-gray-800"
-          @click="mobileMenuOpen = !mobileMenuOpen"
+          class="flex size-[34px] items-center justify-center rounded-[9px] border border-line3 text-mut1 transition-colors duration-300 hover:border-acc/55 hover:text-tx1 md:hidden"
           aria-label="Toggle menu"
+          @click="mobileMenuOpen = !mobileMenuOpen"
         >
           <svg class="size-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
             <path v-if="!mobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -67,16 +78,16 @@ function toggleLocale() {
       </div>
     </div>
 
-    <div v-if="mobileMenuOpen" class="border-t border-gray-200 bg-white/95 px-4 py-4 backdrop-blur-md sm:px-6 md:hidden dark:border-gray-700 dark:bg-gray-900/95">
-      <div class="flex flex-col gap-3">
+    <div v-if="mobileMenuOpen" class="border-t border-line1 bg-navbg px-4 py-4 backdrop-blur-[14px] sm:px-7 md:hidden">
+      <div class="flex flex-col gap-2">
         <a
           v-for="item in navItems"
           :key="item"
           :href="`#${item}`"
-          class="rounded-lg px-3 py-2 text-sm transition-colors"
+          class="rounded-lg px-3 py-2 text-[13.5px] transition-colors"
           :class="activeSection === item
-            ? 'text-primary-600 font-semibold bg-primary-50 dark:text-primary-400 dark:bg-primary-900/30'
-            : 'text-gray-600 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800'"
+            ? 'bg-acc/18 font-semibold text-acc-strong'
+            : 'text-tx2 hover:bg-hovbg hover:text-tx1'"
           @click="mobileMenuOpen = false"
         >
           {{ t(`nav.${item}`) }}

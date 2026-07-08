@@ -16,6 +16,7 @@
     "viewWork": "View my work"
   },
   "about": {
+    "sectionNumber": "01.",
     "title": "About me",
     "description": "I believe continuous technical and professional growth is the foundation of excellence in software engineering. I prioritize best practices, clean architecture, and high-quality code to deliver scalable, resilient, and reliable systems. I value a positive mindset, strong collaboration, and knowledge sharing as key drivers of high-performing teams. Currently pursuing my Computer Science degree at UNIT.",
     "yearsExperience": "+1 year professional",
@@ -115,6 +116,7 @@
     ]
   },
   "education": {
+    "sectionNumber": "04.",
     "title": "Education",
     "items": [
       {
